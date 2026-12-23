@@ -1,10 +1,10 @@
 {
-    "version":  "0.13.2",
-    "versionCode":  38,
+    "version":  "0.13.3",
+    "versionCode":  39,
     "channel":  "beta",
-    "file":  "apk/AFS-Controller-0.13.2.apk",
-    "commit":  "7f4e9ede58bca6699527d8a3b3cdcfc97d035e7b",
-    "sha256":  "5822b666375d057e74f66c676e70cb2ef6e73ae0a9ed608f781027037f3d0e18",
+    "file":  "apk/AFS-Controller-0.13.3.apk",
+    "commit":  "452db379b0eee2bcb72b044958c199c00cb37501",
+    "sha256":  "ea2b8be2651a74490ccccbd081160f940a12bd8ec75a514d2cc116bcd6d2a84b",
     "size":  1879779,
     "published":  "2026-12-23"
 }
